@@ -114,5 +114,5 @@ v_oleje5 = "Oleje specjalistyczne i aktywne (Antyoksydacyjne, regenerujące, bio
 const combOlejeText = [v_oleje1, v_oleje2, v_oleje3, v_oleje4, v_oleje5].filter(text => text.length > 0).join("\n\n");
 
 return combOlejeText;
-)
+}
 
