@@ -89,3 +89,30 @@ function analizujSkladINCI(inciText, bazaKategorii, regulyRegex) {
   return wynikStringi;
 }
 
+
+// --------------------------------
+
+
+function getOlejeOpis(v_oleje1, v_oleje2, v_oleje3, v_oleje4, v_oleje5){
+
+if (v_oleje1 && v_oleje1.trim() !== ""){
+v_oleje1 = "Oleje eteryczne i aromatyczne: " + v_oleje1.trim();
+}
+if (v_oleje2 && v_oleje2.trim() !== ""){
+v_oleje2 = "Oleje lekkie i schnące (Cera tłusta, mieszana, trądzikowa / Włosy niskoporowate): " + v_oleje2.trim();
+}
+if (v_oleje3 && v_oleje3.trim() !== ""){
+v_oleje3 = "Oleje średnie i bazowe (Uniwersalne / Cera normalna i mieszana / Włosy średnioporowate): " + v_oleje3.trim();
+}
+if (v_oleje4 && v_oleje4.trim() !== ""){
+v_oleje4 = "Oleje odżywcze, okluzyjne i masła (Cera sucha, dojrzała / Włosy wysokoporowate, zniszczone): " + v_oleje4.trim();
+}
+if (v_oleje5 && v_oleje5.trim() !== ""){
+v_oleje5 = "Oleje specjalistyczne i aktywne (Antyoksydacyjne, regenerujące, bio-retinol): " + v_oleje5.trim();
+}
+
+const combOlejeText = [v_oleje1, v_oleje2, v_oleje3, v_oleje4, v_oleje5].filter(text => text.length > 0).join("\n\n");
+
+return combOlejeText;
+)
+
