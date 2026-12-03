@@ -1,7 +1,7 @@
 let aktywneComplex = [
 ["Ecoskin", "alpha-glucan oligosaccharide, polymnia sonchifolia root juice, maltodextrin, lactobacillus", "Stymuluje właściwości obronne skóry. Pomaga regulować ilość bakterii przyczyniających się do jej nadmiernego przetłuszczania."],
 ["Natori Exobiome LB", "lactobacillus extracellular vesicles, butylene glycol, 1,2-hexanediol", "Jest składnikiem egzosomów pochodzących z Lactobacillus. Jest wielkości 1/20 zwykłej Lactobacillus i około 300 razy mniejszy niż rozmiar porów, co pozwala na doskonałe wchłanianie i penetrację skóry. Doskonale poprawia elastyczność, redukuje zmarszczki i rozjaśnia skórę. Wspomaga regenerację i gojenie skóry. Wzmacnia jej odporność. Idealne przy trądziku, AZS i cerze naczynkowej. "],
-["Natori Vita Complex HD (C)", "biotin, panthenol, thiamine hcl, cyanocobalamin, riboflavin, pyridoxine, folic acid, menadione, bioflavonoids, ascorbic acid, tocopheryl acetate, gluthathione", "Zaawansowany kompleks witaminowy, zawierający mieszankę dwunastu różnych witamin, o działaniu nawilżającym, rozjaśniającym, regenerującym i przeciwzapalnym."]
+["Natori Vita Complex HD (C)", "biotin, panthenol, thiamine hcl, cyanocobalamin, riboflavin, pyridoxine, folic acid, menadione, bioflavonoids, ascorbic acid, tocopheryl acetate, glutathione", "Zaawansowany kompleks witaminowy, zawierający mieszankę dwunastu różnych witamin, o działaniu nawilżającym, rozjaśniającym, regenerującym i przeciwzapalnym."]
 ];
 
 let complex_1 = [
