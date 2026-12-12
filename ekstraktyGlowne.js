@@ -454,7 +454,7 @@ let ekstraktyGlowne = [
   ["Ekstrakt z Ruszczyka Kolczastego", "ruscus aculeatus root extract", "Wzmacnia naczynia krwionośne, zmniejsza obrzęki i zaczerwienienia."],
   ["Ferment drożdżowy (Saccharomyces / Cerevisiae)", "saccharomyces ferment, saccharomyces cerevisiae extract", "Bogaty w peptydy i witaminy B. Działa nawilżająco, regenerująco i stymuluje odnowę komórkową."],
   ["Filtrat z fermentacji Saccharomyces (Łzawica / Ziemniak / Śluz Ślimaka)", "saccharomyces/coix lacryma-jobi ferment filtrate, saccharomyces/potato extract ferment filtrate, saccharomyces/snail secretion ferment filtrate", "Silnie nawilża, regeneruje, rozświetla i poprawia teksturę skóry."],
-  ["Ekstrakt z Trzciny Cukrowej", "saccharum officinarum (sugar cane) extract", "Naturalne źródło kwasu glikolowego (AHA). Działa delikatnie złuszczająco, rozjaśniająco i nawilżająco."],
+  ["Ekstrakt z Trzciny Cukrowej", "saccharum officinarum (sugar cane) extract,saccharum officinarum (sugarcane) extract, saccharum officinarum extract", "Naturalne źródło kwasu glikolowego (AHA). Działa delikatnie złuszczająco, rozjaśniająco i nawilżająco."],
   ["Ekstrakt z Soliródka Zielnego", "salicornia herbacea extract", "Bogaty w aminokwasy. Działa silnie nawilżająco i wzmacnia barierę naskórkową."],
   ["Ekstrakt z Kory Wierzby (Białej / Purpurowej)", "salix alba (willow) bark extract, salix purpurea bark extract, salix alba bark extract, salix alba (willow) extract", "Naturalne źródło kwasu salicylowego (BHA). Działa przeciwzapalnie, złuszczająco i oczyszcza pory."],
   ["Ekstrakt z Ikry Łososia", "salmon egg extract", "Bogaty w omega-3 i peptydy. Działa regenerująco, odżywczo i przeciwstarzeniowo."],
