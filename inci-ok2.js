@@ -233,6 +233,7 @@ ok_inci = [
 "aqua (water)",
 "aqua",
 "argentiere icecap water",
+"purified water",
 "water",
 "aloe barbadensis leaf aqua",
 "aloe barbadensis leaf water",
