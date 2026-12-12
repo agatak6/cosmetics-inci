@@ -117,6 +117,7 @@ ok_inci = [
 "natto gum",
 "nelumbo nucifera flower powder",
 "neopentyl glycol diheptanoate",
+"neopentyl glycol dicaprate",
 "o-cymen-5-ol",
 "oat amino acids",
 "octyldodecanol",
