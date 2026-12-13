@@ -164,6 +164,7 @@ ok_inci = [
 "dicalcium phosphate",
 "dicetyl phosphate",
 "didecyldimonium chloride",
+"diethoxyethyl succinate",
 "diethylhexyl sodium sulfosuccinate",
 "diethylhexyl syringylidenemalonate",
 "dihydroxyacetone",
